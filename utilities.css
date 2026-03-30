@@ -1,0 +1,724 @@
+/* ============================================
+   LA LOCANDA DEL TEMPIO - ADDITIONAL STYLES
+   Form validation, animations, and utilities
+   ============================================ */
+
+/* ============================================
+   FORM MESSAGES
+   ============================================ */
+
+.form-message {
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    background-color: #f0f8f0;
+    border-left: 4px solid var(--success-color);
+    color: var(--success-color);
+}
+
+.form-error-container {
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    font-size: 0.95rem;
+    background-color: #f8f0f0;
+    border-left: 4px solid #d32f2f;
+    color: #d32f2f;
+    display: none;
+}
+
+.success-message {
+    background-color: #f0f8f0;
+    border-color: var(--success-color);
+    color: var(--success-color);
+}
+
+/* ============================================
+   FORM INPUT FOCUS STATES
+   ============================================ */
+
+input:required:invalid,
+select:required:invalid {
+    border-color: #d32f2f;
+}
+
+input:required:valid,
+select:required:valid {
+    border-color: var(--success-color);
+}
+
+/* ============================================
+   ANIMATIONS
+   ============================================ */
+
+@keyframes slideIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeInScale {
+    from {
+        opacity: 0;
+        transform: scale(0.95);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes shimmer {
+    0% {
+        background-position: -200% 0;
+    }
+    100% {
+        background-position: 200% 0;
+    }
+}
+
+.fade-in {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in-visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Staggered animation delays for grid items */
+.why-card:nth-child(1).fade-in-visible { transition-delay: 0s; }
+.why-card:nth-child(2).fade-in-visible { transition-delay: 0.1s; }
+.why-card:nth-child(3).fade-in-visible { transition-delay: 0.2s; }
+.why-card:nth-child(4).fade-in-visible { transition-delay: 0.3s; }
+
+.menu-category:nth-child(1).fade-in-visible { transition-delay: 0s; }
+.menu-category:nth-child(2).fade-in-visible { transition-delay: 0.15s; }
+.menu-category:nth-child(3).fade-in-visible { transition-delay: 0.3s; }
+
+.stat-card:nth-child(1).fade-in-visible { transition-delay: 0s; }
+.stat-card:nth-child(2).fade-in-visible { transition-delay: 0.1s; }
+.stat-card:nth-child(3).fade-in-visible { transition-delay: 0.2s; }
+
+.testimonial:nth-child(1).fade-in-visible { transition-delay: 0.1s; }
+.testimonial:nth-child(2).fade-in-visible { transition-delay: 0.2s; }
+.testimonial:nth-child(3).fade-in-visible { transition-delay: 0.3s; }
+
+/* ============================================
+   COOKIE CONSENT BANNER
+   ============================================ */
+
+.cookie-banner {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    background-color: var(--dark-text);
+    color: white;
+    padding: 20px;
+    z-index: 999;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 -2px 8px rgba(0, 0, 0, 0.2);
+}
+
+.cookie-banner p {
+    margin: 0;
+    margin-right: 20px;
+    color: white;
+    font-size: 0.95rem;
+}
+
+.cookie-banner button {
+    margin-left: 10px;
+}
+
+@media (max-width: 768px) {
+    .cookie-banner {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .cookie-banner p {
+        margin-right: 0;
+    }
+
+    .cookie-banner button {
+        margin-left: 0;
+        margin-right: 10px;
+    }
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.active {
+    color: var(--terracotta, #C45A32) !important;
+    font-weight: 700;
+}
+
+.nav-links a.active {
+    color: var(--terracotta, #C45A32) !important;
+}
+
+.nav-links a.active::after {
+    width: 100% !important;
+    background: var(--gold-accent, #C9A962) !important;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-light {
+    color: var(--light-text);
+}
+
+.text-dark {
+    color: var(--dark-text);
+}
+
+.mt-small {
+    margin-top: 1rem;
+}
+
+.mt-medium {
+    margin-top: 2rem;
+}
+
+.mt-large {
+    margin-top: 3rem;
+}
+
+.mb-small {
+    margin-bottom: 1rem;
+}
+
+.mb-medium {
+    margin-bottom: 2rem;
+}
+
+.mb-large {
+    margin-bottom: 3rem;
+}
+
+.p-small {
+    padding: 1rem;
+}
+
+.p-medium {
+    padding: 2rem;
+}
+
+.p-large {
+    padding: 3rem;
+}
+
+/* ============================================
+   RESPONSIVE TABLE STYLING
+   ============================================ */
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 2rem;
+}
+
+table thead {
+    background-color: var(--light-bg);
+    border-bottom: 2px solid var(--border-color);
+}
+
+table th {
+    padding: 12px;
+    text-align: left;
+    font-weight: 600;
+    color: var(--dark-text);
+}
+
+table td {
+    padding: 12px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+table tbody tr:hover {
+    background-color: var(--cream);
+}
+
+/* ============================================
+   BADGE STYLING
+   ============================================ */
+
+.badge {
+    display: inline-block;
+    padding: 4px 8px;
+    background-color: var(--primary-color);
+    color: white;
+    border-radius: 20px;
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.badge-success {
+    background-color: var(--success-color);
+}
+
+.badge-warning {
+    background-color: #ff9800;
+}
+
+.badge-danger {
+    background-color: #d32f2f;
+}
+
+/* ============================================
+   RATING STARS
+   ============================================ */
+
+.rating {
+    display: inline-block;
+    color: #FFD700;
+    font-size: 1.2rem;
+}
+
+.rating.small {
+    font-size: 0.9rem;
+}
+
+.rating.large {
+    font-size: 1.5rem;
+}
+
+/* ============================================
+   HOVER EFFECTS
+   ============================================ */
+
+.hover-lift {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.hover-lift:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.hover-color {
+    transition: color 0.3s ease;
+}
+
+.hover-color:hover {
+    color: var(--secondary-color);
+}
+
+/* ============================================
+   GRID LAYOUTS
+   ============================================ */
+
+.grid-2 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+}
+
+.grid-3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.grid-4 {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 30px;
+}
+
+@media (max-width: 1024px) {
+    .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .grid-2,
+    .grid-3,
+    .grid-4 {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ============================================
+   DIVIDER STYLES
+   ============================================ */
+
+.divider {
+    height: 2px;
+    background: linear-gradient(90deg, transparent, var(--border-color), transparent);
+    margin: 2rem 0;
+}
+
+.divider-light {
+    border-top: 1px solid var(--border-color);
+    margin: 1rem 0;
+}
+
+/* ============================================
+   ALERT BOXES
+   ============================================ */
+
+.alert {
+    padding: 15px 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+    border-left: 4px solid var(--primary-color);
+}
+
+.alert-info {
+    background-color: #d1ecf1;
+    border-left-color: #0c5460;
+    color: #0c5460;
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-left-color: #155724;
+    color: #155724;
+}
+
+.alert-warning {
+    background-color: #fff3cd;
+    border-left-color: #856404;
+    color: #856404;
+}
+
+.alert-danger {
+    background-color: #f8d7da;
+    border-left-color: #721c24;
+    color: #721c24;
+}
+
+/* ============================================
+   SCROLL TO TOP BUTTON
+   ============================================ */
+
+.scroll-to-top {
+    position: fixed;
+    bottom: 30px;
+    right: 30px;
+    width: 50px;
+    height: 50px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 50%;
+    cursor: pointer;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    z-index: 99;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 12px rgba(139, 69, 19, 0.3);
+}
+
+.scroll-to-top:hover {
+    background-color: var(--secondary-color);
+    transform: translateY(-3px);
+}
+
+.scroll-to-top.show {
+    display: flex;
+}
+
+/* ============================================
+   LOADING SPINNER
+   ============================================ */
+
+.spinner {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 3px solid var(--border-color);
+    border-top-color: var(--primary-color);
+    border-radius: 50%;
+    animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+.spinner.small {
+    width: 20px;
+    height: 20px;
+    border-width: 2px;
+}
+
+/* ============================================
+   TEXT STYLES
+   ============================================ */
+
+.text-muted {
+    color: var(--light-text);
+}
+
+.text-sm {
+    font-size: 0.875rem;
+}
+
+.text-lg {
+    font-size: 1.125rem;
+}
+
+.text-xl {
+    font-size: 1.5rem;
+}
+
+.font-bold {
+    font-weight: 700;
+}
+
+.font-italic {
+    font-style: italic;
+}
+
+.text-underline {
+    text-decoration: underline;
+}
+
+.text-strikethrough {
+    text-decoration: line-through;
+}
+
+/* ============================================
+   CARD COMPONENT
+   ============================================ */
+
+.card {
+    background: white;
+    border: 1px solid var(--border-color);
+    border-radius: 8px;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.card:hover {
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card-header {
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+    margin-bottom: 15px;
+}
+
+.card-footer {
+    padding-top: 15px;
+    border-top: 1px solid var(--border-color);
+    margin-top: 15px;
+}
+
+/* ============================================
+   MODAL/OVERLAY
+   ============================================ */
+
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.modal.show {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.modal-content {
+    background-color: white;
+    padding: 40px;
+    border-radius: 8px;
+    max-width: 600px;
+    width: 90%;
+    max-height: 90vh;
+    overflow-y: auto;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.3);
+}
+
+.modal-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid var(--border-color);
+}
+
+.modal-close {
+    font-size: 1.5rem;
+    cursor: pointer;
+    background: none;
+    border: none;
+    color: var(--light-text);
+}
+
+.modal-close:hover {
+    color: var(--dark-text);
+}
+
+/* ============================================
+   BREADCRUMB NAVIGATION
+   ============================================ */
+
+.breadcrumb {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 2rem;
+    font-size: 0.9rem;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.breadcrumb a {
+    color: var(--primary-color);
+}
+
+.breadcrumb a:hover {
+    text-decoration: underline;
+}
+
+.breadcrumb .separator {
+    color: var(--light-text);
+    margin: 0 5px;
+}
+
+.breadcrumb .active {
+    color: var(--light-text);
+    font-weight: 700;
+}
+
+/* ============================================
+   PAGINATION
+   ============================================ */
+
+.pagination {
+    display: flex;
+    gap: 5px;
+    margin: 2rem 0;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.pagination a,
+.pagination span {
+    display: inline-block;
+    padding: 8px 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 4px;
+    text-align: center;
+    min-width: 40px;
+    transition: all 0.3s ease;
+}
+
+.pagination a:hover {
+    background-color: var(--light-bg);
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+.pagination .active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+/* ============================================
+   PRINT STYLES
+   ============================================ */
+
+@media print {
+    body {
+        background-color: white;
+    }
+
+    .navbar,
+    .footer,
+    .sticky-booking,
+    .cookie-banner {
+        display: none;
+    }
+
+    section {
+        page-break-inside: avoid;
+    }
+
+    a {
+        text-decoration: underline;
+    }
+
+    .btn {
+        border: 1px solid var(--dark-text);
+        color: var(--dark-text);
+    }
+}
+
+/* ============================================
+   DARK MODE SUPPORT (Optional)
+   ============================================ */
+
+@media (prefers-color-scheme: dark) {
+    /* Uncomment if you want to support dark mode */
+    /*
+    body {
+        background-color: #1a1a1a;
+        color: #e0e0e0;
+    }
+
+    .card {
+        background-color: #2a2a2a;
+        border-color: #3a3a3a;
+    }
+    */
+}

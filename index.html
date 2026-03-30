@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Timeless Roma - Pub e cocktail bar nel cuore di Pigneto. Drink artigianali, aperitivo, musica e atmosfera unica. Il punto di ritrovo della movida romana.">
+    <meta name="keywords" content="Timeless Roma, pub Pigneto, bar Roma, cocktail bar, aperitivo Roma, nightlife Pigneto, drink artigianali, movida romana">
+    <title>Timeless Roma - Pub & Cocktail Bar nel Cuore di Pigneto</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="utilities.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Barra di Navigazione -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h1>Timeless</h1>
+                <p class="tagline">Pub & Bar • Pigneto</p>
+            </div>
+            <button class="hamburger" id="hamburger" aria-label="Apri menu di navigazione">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">Chi Siamo</a></li>
+                <li><a href="menu.pdf" target="_blank">Menu</a></li>
+                <li><a href="#gallery">Galleria</a></li>
+                <li><a href="#location">Dove Siamo</a></li>
+                <li><a href="tel:+3906XXXXXXX" class="cta-nav">Contattaci</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Sezione Hero -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2 class="hero-headline">Il Tuo <span>Rifugio</span> nel Cuore di Pigneto</h2>
+            <p class="hero-subheadline">Cocktail artigianali, birre selezionate e l'atmosfera unica della movida romana. Dove ogni sera diventa un'esperienza.</p>
+            <div class="hero-cta-group">
+                <a href="tel:+3906XXXXXXX" class="btn btn-primary">📞 Chiamaci</a>
+                <a href="menu.pdf" target="_blank" class="btn btn-secondary">Menu</a>
+            </div>
+            <div class="hero-features">
+                <div class="hero-feature">
+                    <span class="feature-icon">🍸</span>
+                    <span class="feature-text">Cocktails</span>
+                </div>
+                <div class="hero-divider"></div>
+                <div class="hero-feature">
+                    <span class="feature-icon">🍺</span>
+                    <span class="feature-text">Birre Artigianali</span>
+                </div>
+                <div class="hero-divider"></div>
+                <div class="hero-feature">
+                    <span class="feature-icon">🎵</span>
+                    <span class="feature-text">Musica Live</span>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll indicator -->
+        <div class="hero-scroll">
+            <span></span>
+        </div>
+    </section>
+
+    <!-- Sezione Chi Siamo -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>La Nostra Storia</h3>
+                    <p>Timeless è nato dall'idea di creare un luogo senza tempo nel quartiere più vivo di Roma. Un posto dove il passato incontra il presente, dove ogni drink racconta una storia.</p>
+                    <p>Pigneto è il cuore pulsante della nightlife romana — un quartiere dove artisti, musicisti e spiriti liberi si ritrovano ogni sera. Volevamo creare un bar che incarnasse questa energia: un mix perfetto tra pub tradizionale e cocktail bar contemporaneo.</p>
+                    <p>I nostri bartender sono artigiani del drink. Ogni cocktail è preparato con ingredienti di qualità, dalla selezione delle birre artigianali ai distillati premium. Ma non è solo questione di cosa bevi — è come ti senti mentre lo fai.</p>    
+                </div>
+                <div class="about-image">
+                    <img src="images/about.jpeg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sezione Galleria -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <h3 class="section-title">La Nostra Galleria</h3>
+            <p class="gallery-intro">L'atmosfera Timeless in ogni scatto</p>
+
+            <div class="gallery-grid">
+                <div class="gallery-item fade-in">
+                    <div class="image-placeholder gallery-img">
+                        <p>Signature Cocktails</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <div class="image-placeholder gallery-img">
+                        <p>Il nostro bancone</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <div class="image-placeholder gallery-img">
+                        <p>Serate dal vivo</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <div class="image-placeholder gallery-img">
+                        <p>Birre artigianali</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <div class="image-placeholder gallery-img">
+                        <p>Aperitivo time</p>
+                    </div>
+                </div>
+                <div class="gallery-item fade-in">
+                    <div class="image-placeholder gallery-img">
+                        <p>L'atmosfera serale</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="gallery-cta">
+                <a href="menu.pdf" target="_blank" class="btn btn-secondary">Scopri il Drink Menu</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sezione Recensioni -->
+    <section class="social-proof">
+        <div class="container">
+            <div class="proof-header">
+                <h3>Cosa Dicono di Noi</h3>
+                <p>Perché Timeless è il bar preferito di Pigneto</p>
+            </div>
+
+            <div class="testimonials">
+                <!-- RECENSIONE 1 - Sostituire con recensione reale da Google/TripAdvisor -->
+                <div class="testimonial fade-in">
+                    <p class="rating" aria-label="Valutazione: 5 stelle">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                    <p class="quote">Un’esperienza semplicemente straordinaria. Timeless è il luogo ideale per chi cerca raffinatezza, qualità e atmosfera in un’unica serata. Il cibo è eccellente, curato nei minimi dettagli, con sapori autentici e presentazioni eleganti che conquistano dal primo assaggio.</p>
+                    <p class="author">— Allesandro</p>
+                </div>
+                <!-- RECENSIONE 2 - Sostituire con recensione reale da Google/TripAdvisor -->
+                <div class="testimonial fade-in">
+                    <p class="rating" aria-label="Valutazione: 5 stelle">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                    <p class="quote">Una piacevole scoperta, di quelle di cui ti viene voglia di parlare agli amici. Ambiente raffinato con scelta di musica molto particolare, servizio cordiale, tranquillità e... cocktail veramente ben fatti</p>
+                    <p class="author">— Flavia</p>
+                </div>
+                <!-- RECENSIONE 3 - Sostituire con recensione reale da Google/TripAdvisor -->
+                <div class="testimonial fade-in">
+                    <p class="rating" aria-label="Valutazione: 5 stelle">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+                    <p class="quote">Panini strepitosi, le patatine sia americane dolci che classiche le migliori assaggiate a Roma, non scherzo. Altissima qualità. Locale davvero curato e tante serate con musica live ai giusti livelli. Top</p>
+                    <p class="author">— Diego</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sezione Dove Siamo -->
+    <section id="location" class="location">
+        <div class="container">
+            <h3 class="section-title">Dove Trovarci</h3>
+            <p class="location-subtitle">Nel Cuore della Movida di Pigneto</p>
+
+            <!-- Map Full Width -->
+            <div class="location-map-wrapper">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2970.1!2d12.5242638!3d41.8907046!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x132f622623bcc7fb%3A0x91dd6cc4d6adbff1!2sTIMELESS%20%7C%20Roma!5e0!3m2!1sit!2sit!4v1711500000000!5m2!1sit!2sit" width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+
+            <!-- Info Cards Grid -->
+            <div class="location-grid">
+                <div class="location-card fade-in">
+                    <div class="location-icon">📍</div>
+                    <h5>Indirizzo</h5>
+                    <p><strong>Timeless Roma</strong><br>
+                    Via Alberto da Giussano, 69<br>
+                    00176 Roma RM</p>
+                    <a href="https://maps.google.com/?q=Timeless+Roma+Via+Alberto+da+Giussano+69" target="_blank" class="card-link">Apri in Google Maps →</a>
+                </div>
+
+                <div class="location-card fade-in">
+                    <div class="location-icon">🕐</div>
+                    <h5>Orari</h5>
+                    <div class="hours-simple">
+                        <div class="hours-main">
+                            <span class="hours-label">Aperto</span>
+                            <span class="hours-time">18:00 – 00:30</span>
+                        </div>
+                        <p class="hours-closed">Lunedì chiuso</p>
+                        <div class="happy-hour-badge">
+                            <span class="hh-icon">🍸</span>
+                            <div class="hh-text">
+                                <span class="hh-label">Happy Hour</span>
+                                <span class="hh-time">18:00 – 20:00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="location-card fade-in">
+                    <div class="location-icon">📞</div>
+                    <h5>Contatti</h5>
+                    <p><a href="tel:+3906XXXXXXX">+39 06 XXX XXXX</a><br>
+                    info@timelessroma.com</p>
+                    <a href="https://instagram.com/timelessroma" target="_blank" class="card-link">@timelessroma su Instagram →</a>
+                </div>
+            </div>
+
+            <div class="location-cta-center">
+                <a href="tel:+3906XXXXXXX" class="btn btn-primary">📞 Chiamaci per Info</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <h5>Timeless Roma</h5>
+                <p>Pub & Cocktail Bar<br>
+                Via Alberto da Giussano, 69<br>
+                00176 Roma, Italia</p>
+            </div>
+            <div class="footer-section">
+                <h5>Orari</h5>
+                <p><strong>18:00 – 00:30</strong><br>
+                <em>Lunedì chiuso</em><br>
+                <span style="color: var(--champagne);">🍸 Happy Hour 18:00-20:00</span></p>
+            </div>
+            <div class="footer-section">
+                <h5>Esplora</h5>
+                <ul>
+                    <li><a href="menu.pdf" target="_blank">Drink Menu</a></li>
+                    <li><a href="#gallery">Galleria</a></li>
+                    <li><a href="#location">Dove Siamo</a></li>
+                    <li><a href="#about">Chi Siamo</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h5>Contatti</h5>
+                <p><a href="tel:+3906XXXXXXX">+39 06 XXX XXXX</a><br>
+                info@timelessroma.com<br>
+                <a href="https://instagram.com/timelessroma" target="_blank">@timelessroma</a></p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Timeless Roma. Tutti i diritti riservati. | Fatto con 🍸 a Pigneto</p>
+        </div>
+    </footer>
+
+    <!-- Pulsante Chiamata Fisso (Mobile) -->
+    <div class="sticky-booking">
+        <a href="tel:+3906XXXXXXX" class="btn btn-primary">📞 Chiamaci</a>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
